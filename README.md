@@ -67,3 +67,12 @@ Full Stack Developer with hands-on experience building web applications with **P
 ![Postman](https://img.shields.io/badge/Postman-161B22?style=for-the-badge&logo=postman&logoColor=FF6C37&labelColor=0D1117)
 
 </div>
+
+---
+
+## Featured Work
+
+| Project | What it does |
+| :--- | :--- |
+| **[Almas Hospital](https://almashospital.almasinstitutions.com/)** | Multi-specialty hospital website with department pages, blogs, careers and a chat assistant that answers from the site's own content. |
+| **[CH.ALMAS.IMB Diagnostics](https://ch-almas-imb-diagnostics.com/)** | Diagnostics-centre website with a custom CMS: role-based access, content approval workflow, enquiry management and audit log. |
