@@ -76,3 +76,13 @@ Full Stack Developer with hands-on experience building web applications with **P
 | :--- | :--- |
 | **[Almas Hospital](https://almashospital.almasinstitutions.com/)** | Multi-specialty hospital website with department pages, blogs, careers and a chat assistant that answers from the site's own content. |
 | **[CH.ALMAS.IMB Diagnostics](https://ch-almas-imb-diagnostics.com/)** | Diagnostics-centre website with a custom CMS: role-based access, content approval workflow, enquiry management and audit log. |
+
+---
+
+<div align="center">
+
+### Open to collaborating on full stack and AI-powered web projects.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,55:161B22,100:0D1117&height=140&section=footer" width="100%" />
+
+</div>
